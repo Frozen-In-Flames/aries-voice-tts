@@ -87,5 +87,11 @@ Corpus complete (61 of 61 items plus 2 bonus takes, November 21, 2026)
 and published in this repository with the validated voicepack. The
 fine-tuned model was trained on November 22, 2026 and is published
 here, in the voicepack and loose under `model/`; generated samples
-from it are on the demo page. Remaining: wiring the demo's Speak
-button to run the published ONNX model in the browser.
+from it are on the demo page. The demo page's Speak button runs the
+published ONNX model in the browser (piper-phonemize for phonemes,
+sherpa-onnx in a worker for synthesis), as shipped in `index.html`.
+The published assets are verified by the suite in `tests/`
+(`python3 -m unittest discover -s tests`): the model and voicepack
+hashes match their manifests, the corpus and samples check out, and
+the model synthesizes a held-out line; the synthesis test needs
+`pip install piper-tts` and skips without it.
