@@ -21,7 +21,7 @@ anyone who only needs the model itself.
 This repository holds the complete lifecycle of one artist-owned voice
 model: the recording corpus, the segmentation and training pipeline, the
 trained model, and a demo page where text can be typed and heard back in
-the artist's voice. It exists so the claim "a custom model of this voice"
+the artist's voice. It exists so the claim \"a custom model of this voice\"
 is verifiable by listening, not by assertion.
 
 ## Corpus
@@ -40,6 +40,16 @@ Script (Aries Hilton), recorded by the artist on November 21, 2026:
 61 labeled items in total, segmented from the original take against the
 script, each with a manifest entry (item, start, end, duration, matched
 text).
+
+## Recording new corpus material
+
+New corpus recordings are captured with the Voice Asset Format capture
+kit: [voice-corpus-capture-kit.md](https://github.com/Frozen-In-Flames/voice-asset-format/blob/main/examples/voice-corpus-capture-kit.md)
+in the voice-asset-format repository. The kit presents the standard
+corpus as a guided iPhone recording session, and the corpus self-check
+in the same repository (`tools/voice-corpus-self-check.py`) verifies a
+finished session against the spec's naming and format rules before the
+recordings are packaged.
 
 ## Pipeline
 
