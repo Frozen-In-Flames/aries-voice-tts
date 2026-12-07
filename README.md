@@ -51,6 +51,17 @@ in the same repository (`tools/voice-corpus-self-check.py`) verifies a
 finished session against the spec's naming and format rules before the
 recordings are packaged.
 
+## Fine-tuning: how this model was built
+
+Recording is the first stage of the build, not the whole of it.
+[FINE-TUNING.md](FINE-TUNING.md) teaches the complete path from a
+recorded corpus to a trained custom model: why the standard corpus is
+shaped for phoneme coverage, how the recordings are segmented and
+packaged as a voicepack, how the model was fine-tuned from the Piper
+base checkpoint, how the published checkpoint was selected by
+measurement, and how the finished model is loaded. It also states
+plainly which details the repositories do not document.
+
 ## Pipeline
 
 1. Segment the take into the 61 labeled items (local ASR alignment).
